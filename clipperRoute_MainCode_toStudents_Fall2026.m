@@ -76,6 +76,7 @@ velocityScaleForPlotting = R_Jupiter*10; % this is just for drawing the velocity
 % Plot the Sun ("Two scoops of raisins!" - Sun)
 plot3(0,0,0,'yo'); 
 text(0,0,0,'Sun');
+%add the label for the different orbits
 hold on;
 
 %
